@@ -1,0 +1,58 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "field:sales_person_name",
+ "creation": "2026-02-23 15:35:59.750361",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "sales_person_id",
+  "sales_person_name",
+  "territory",
+  "designation"
+ ],
+ "fields": [
+  {
+   "fieldname": "sales_person_id",
+   "fieldtype": "Link",
+   "label": "Sales Person Id",
+   "options": "Employee"
+  },
+  {
+   "fetch_from": "sales_person_id.first_name",
+   "fieldname": "sales_person_name",
+   "fieldtype": "Data",
+   "label": "Sales Person Name",
+   "unique": 1
+  },
+  {
+   "fetch_from": "sales_person_id.custom_territory",
+   "fieldname": "territory",
+   "fieldtype": "Data",
+   "label": "Territory"
+  },
+  {
+   "fetch_from": "sales_person_id.designation",
+   "fieldname": "designation",
+   "fieldtype": "Data",
+   "label": "Designation"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2026-02-23 15:53:10.454362",
+ "modified_by": "Administrator",
+ "module": "Pratica",
+ "name": "Sales Employee",
+ "naming_rule": "By fieldname",
+ "owner": "Administrator",
+ "permissions": [],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": []
+}

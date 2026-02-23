@@ -1,0 +1,14 @@
+[
+	{
+		"doctype": "Email Alert",
+		"name": "Customer Workflow Notification",
+		"enabled": 1,
+		"document_type": "Customer",
+		"event": "Value Change",
+		"value_changed": "workflow_state",
+		"subject": "Customer {{ doc.name }} - Workflow Status Changed",
+		"message": "<p>Customer <strong>{{ doc.customer_name }}</strong> workflow status has been changed to <strong>{{ doc.workflow_state }}</strong>.</p>",
+		"send_to_all_assignees": 0,
+		"recipients": []
+	}
+]
